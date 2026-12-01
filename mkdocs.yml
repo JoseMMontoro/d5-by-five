@@ -1,0 +1,60 @@
+site_name: D5 by Five
+site_description: Plain-English, source-cited explainers on Seattle City Council District 5.
+docs_dir: site
+site_dir: _build
+use_directory_urls: false
+# Set site_url when the real URL is known, e.g. https://<user>.github.io/d5-by-five/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.action.edit
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true
+  - attr_list
+
+nav:
+  - Home: index.md
+  - Newsletter:
+      - newsletter/index.md
+      - Issue 0 (sample): newsletter/2026-12-01-sample.md
+  - Who represents D5:
+      - Elected representatives: who/representatives.md
+      - Other people to know: who/other-people.md
+  - Neighborhoods: places/neighborhoods.md
+  - Ongoing issues:
+      - issues/index.md
+      - 2027-28 budget: issues/budget-2027-28.md
+      - Comprehensive Plan: issues/comprehensive-plan.md
+      - Northgate plan: issues/northgate-plan.md
+      - Aurora Ave N: issues/aurora-ave.md
+      - Lake City projects: issues/lake-city.md
+      - Pinehurst Station and buses: issues/transit-pinehurst.md
+      - Levy safety projects: issues/levy-safety-projects.md
+  - Glossary: glossary.md
+  - About:
+      - How we work: about/how-we-work.md
+      - Style guide: about/style-guide.md
+      - Sources and data: about/sources.md
