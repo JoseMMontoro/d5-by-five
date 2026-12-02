@@ -20,4 +20,6 @@ District 5, what's coming up, and how to weigh in. No opinion, with sources on e
 
 During council recess (like December), expect shorter issues. The pipeline can tell us
 exactly how quiet it is: in this sample window only two Full Council meetings actually
-took place.
+took place.[^events]
+
+[^events]: Seattle Legistar, [events list for Nov 16 – Dec 1, 2026](https://webapi.legistar.com/v1/seattle/events?$filter=EventDate%20ge%20datetime'2026-11-16'%20and%20EventDate%20le%20datetime'2026-12-01') (Legistar Web API): Full Council meetings were held Nov 20 and Dec 1; those scheduled Nov 17 and Nov 24 were cancelled. Retrieved 2026-12-01.

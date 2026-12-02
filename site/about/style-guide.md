@@ -8,7 +8,10 @@ whether a person or an AI drafted it.
 
 - Every factual claim links to a primary source (Legistar item, city page, agenda,
   video with timestamp) or, failing that, a named news report.
-- Each page ends with a **Sources** list and a **Last verified** date.
+- Every content page uses numbered **footnotes** for its sources. Each note names the source,
+  says what was taken from it, links it, and gives the date it was read. Where we only saw a
+  source in a search summary and didn't open it, the note says so. Each page also shows a
+  **Last verified** date.
 - If we could not verify something, say so in the text ("not confirmed as of
   <date>"). Never fill the gap with a guess.
 - Numbers (votes, dollars, dates, bill numbers) are copied from the record, never
@@ -37,9 +40,31 @@ whether a person or an AI drafted it.
 
 ## 4. People
 
-- Include only people in an official, organizational, or media role, with contact
-  info they or their organization publish for that role.
-- No home addresses, personal contact info, or private individuals.
+**Who gets a profile.** Elected officials who represent D5, and public-facing agency leaders
+(for example a precinct captain) acting in their official role. Everyone else, such as city
+staff, project managers, and volunteers who lead neighborhood groups, is listed by role and
+organization in the directory, with no personal bio or photo.
+
+**What a profile contains.** The office and what it does, how long the person has held it,
+official contact details, committee assignments and recent votes from the public record, and
+a short background. Contact details are the ones the office publishes for the public.
+
+**Background text.**
+
+- Only education and professional history, restated neutrally in third person.
+- Every statement links its source. If the source is the person's own office, say so
+  ("Her official bio says...") and link the full bio instead of copying it.
+- Don't copy promotional language from official bios. If no official bio exists, say that
+  and leave the section short rather than filling it from unverified sources.
+- No family, health, home address, or other private details, even if an official bio
+  mentions them.
+
+**Photos.** We publish a photo only when we have the right to: a license that allows reuse,
+or the subject's or their office's permission. Each photo must record its credit and
+license, and the site build fails without both. Until then a profile shows an initials
+avatar and links to the official page.
+
+**Votes.** Show how a member voted, taken from the official record. Don't characterize why.
 
 ## 5. AI use
 

@@ -1,0 +1,25 @@
+/* Profile pages: initials avatar (used until a licensed photo is added) and portrait photos. */
+.d5-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  flex: none;
+  object-fit: cover;
+}
+.d5-avatar-lg { width: 5rem; height: 5rem; font-size: 1.7rem; }
+.d5-profile-head { display: flex; align-items: center; gap: 1rem; margin: 0.5rem 0 1rem; }
+.d5-profile-head p { margin: 0; }
+.d5-cards > ul > li { display: block; }
+.d5-cards .d5-avatar { margin-bottom: 0.4rem; }
+@media print { .d5-avatar { border: 1px solid currentColor; background: none; color: inherit; } }
+
+/* Separate adjacent footnote references: "2,3" instead of "23". */
+sup[id^="fnref"] + sup[id^="fnref"]::before { content: ","; margin-right: 0.05em; }

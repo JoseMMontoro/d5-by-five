@@ -2,7 +2,7 @@
 
 **Seattle City Council District 5, explained in plain English, with sources.**
 
-"Five by five" is radio shorthand for *loud and clear*. That's the goal: a clear
+"Five by five" is radio shorthand for *loud and clear*.[^five] That's the goal: a clear
 signal about what local government in North Seattle is doing, without the noise,
 opinion, or lobbying.
 
@@ -14,9 +14,10 @@ opinion, or lobbying.
 
 | If you want to know... | Go to |
 |---|---|
-| Who represents you in District 5 | [Elected representatives](who/representatives.md) |
+| Who represents you in District 5, with profiles | [People to know](who/people/index.md) |
+| The full list of elected representatives | [Elected representatives](who/representatives.md) |
 | Which neighborhoods are in the district | [Neighborhoods](places/neighborhoods.md) |
-| Who else is worth knowing (neighborhood groups, city contacts) | [Other people to know](who/other-people.md) |
+| City contacts and neighborhood groups | [Directory](who/other-people.md) |
 | What's currently being decided | [Ongoing issues](issues/index.md) |
 | What a term like "CB" or "SEPA" means | [Glossary](glossary.md) |
 
@@ -30,3 +31,5 @@ opinion, or lobbying.
   anything is published, and every claim links to its source.
 
 Spot a mistake? Please tell us. Corrections are noted on the page they affect.
+
+[^five]: Wikipedia, [Signal strength and readability report](https://en.wikipedia.org/wiki/Signal_strength_and_readability_report): 'five by five' as informal shorthand for a strong, readable signal ('loud and clear'). The phrase's exact origin is uncertain. Seen in a search summary on 2026-12-02; page not opened.

@@ -25,11 +25,17 @@ theme:
     - navigation.top
     - search.suggest
     - content.action.edit
+    - content.footnote.tooltips
   icon:
     repo: fontawesome/brands/github
 
+extra_css:
+  - stylesheets/people.css
+
 markdown_extensions:
   - tables
+  - md_in_html
+  - footnotes
   - admonition
   - toc:
       permalink: true
@@ -40,9 +46,15 @@ nav:
   - Newsletter:
       - newsletter/index.md
       - Issue 0 (sample): newsletter/2026-12-01-sample.md
-  - Who represents D5:
-      - Elected representatives: who/representatives.md
-      - Other people to know: who/other-people.md
+  - People:
+      - People to know: who/people/index.md
+      - Nilu Jenks (D5): who/people/nilu-jenks.md
+      - Alexis Mercedes Rinck: who/people/alexis-mercedes-rinck.md
+      - Dionne Foster: who/people/dionne-foster.md
+      - Rod Dembowski: who/people/rod-dembowski.md
+      - George Davisson: who/people/george-davisson.md
+      - All elected representatives: who/representatives.md
+      - Directory: who/other-people.md
   - Neighborhoods: places/neighborhoods.md
   - Ongoing issues:
       - issues/index.md

@@ -23,5 +23,7 @@ sources, so these pages describe facts and status only.
 
 Northgate Mall and the area's large redevelopments, North Seattle College, City Light
 projects, and housing and homelessness sites specific to D5. Citywide encampment
-zoning (CB 121195, passed May 2026) is on the record, but we haven't determined whether
+zoning (CB 121195, passed May 2026)[^cb121195] is on the record, but we haven't determined whether
 any sites are in D5, so it isn't presented as a D5 issue.
+
+[^cb121195]: Seattle Legistar, [CB 121195 (Ordinance 127436)](https://seattle.legistar.com/LegislationDetail.aspx?ID=16935): interim zoning provisions to expand the capacity of transitional encampments; Council passed it as amended May 19 and the Mayor signed May 28, 2026 (Legistar Web API). Retrieved 2026-12-01.
