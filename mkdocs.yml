@@ -32,6 +32,7 @@ theme:
 extra_css:
   - stylesheets/people.css
   - stylesheets/meetings.css
+  - stylesheets/issues.css
 
 markdown_extensions:
   - tables

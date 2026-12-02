@@ -22,6 +22,9 @@ record, and additions and fixes made by hand.
 - **Correction**: Removed an unsupported "holiday break" claim. The sample newsletter said the Council was on a holiday break and that nothing was on the calendar. The City's record only marks those meetings as cancelled and gives no reason, and a meeting on Dec 3 has since been scheduled, so the wording was changed and a link to the live Meetings page was added. [D5 by Five: Issue 0 (sample)](newsletter/2026-12-01-sample.md)
 - **Site change**: People section added. Added the People section with profiles for Nilu Jenks, Alexis Mercedes Rinck, Dionne Foster, Rod Dembowski and George Davisson. [People to know in District 5](who/people/index.md)
 - **Site change**: Source footnotes added. Added numbered source footnotes to every content page. [Style guide: neutrality and sourcing rules](about/style-guide.md)
+- **Site change**: Changelog added. Added this changelog. Updates made automatically from the public record and changes made by hand are both listed here. [Changelog](changelog.md)
+- **Site change**: Meetings section added. Added pages for each Seattle City Council meeting, built from the City's legislative record, with items, results, split votes and where they relate to District 5. [Council meetings](meetings/index.md)
+- **Site change**: Issue pages now track the record. Each issue page now shows a status ladder, a dated timeline from the City's legislative record, a what-changed note and the next scheduled step. Where a status comes from news reports and not an official source, the page says so. [Ongoing issues in District 5](issues/index.md)
 
 ## December 1, 2026
 

@@ -1,0 +1,22 @@
+/* Issue pages: status ladder, "updated" marker and timelines. Colors come from the Material theme
+   variables, so light and dark mode both work; state is also carried by shape, text and border style. */
+.d5-ladder { margin: 0.8rem 0 1rem; padding: 0.7rem 0.9rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: 0.3rem; }
+/* .md-typeset prefix: Material's own `.md-typeset ol` rule would otherwise win on specificity and stack the steps. */
+.md-typeset ol.d5-steps { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
+.d5-steps > li.d5-step { display: flex; flex-direction: column; flex: 1 1 5.25rem; min-width: 5.25rem; margin: 0; padding: 0.45rem 0.6rem;
+  border: 2px solid var(--md-default-fg-color--lighter); border-radius: 0.3rem; background: var(--md-default-bg-color); }
+.d5-step .d5-mark { font-size: 1.1rem; line-height: 1.2; }
+.d5-step .d5-step-name { font-weight: 600; font-size: 0.85rem; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.d5-step .d5-step-state { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--md-default-fg-color--light); }
+.d5-step.d5-done { border-style: solid; border-color: var(--md-default-fg-color--light); }
+.d5-step.d5-current { border-style: solid; border-width: 3px; border-color: var(--md-primary-fg-color); background: var(--md-code-bg-color); }
+.d5-step.d5-current .d5-step-state { color: var(--md-default-fg-color); font-weight: 700; }
+.d5-step.d5-todo { border-style: dashed; color: var(--md-default-fg-color--light); }
+.d5-outcome, .d5-hold { margin: 0.6rem 0 0; padding: 0.35rem 0.6rem; border: 3px double var(--md-default-fg-color); border-radius: 0.3rem; display: inline-block; }
+.d5-ladder-caption { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--md-default-fg-color--light); }
+.d5-recent { display: inline-block; padding: 0 0.45rem; border: 1px solid currentColor; border-radius: 0.8rem; font-size: 0.72rem; font-weight: 700;
+  color: var(--md-accent-fg-color); white-space: nowrap; }
+.d5-recent::before { content: "\2605\00a0"; }
+details.d5-timeline { margin: 0.5rem 0; padding: 0.2rem 0.8rem; border: 1px solid var(--md-default-fg-color--lighter); border-radius: 0.3rem; }
+details.d5-timeline > summary { cursor: pointer; font-weight: 600; padding: 0.3rem 0; }
+@media print { .d5-step.d5-current { border-width: 4px; } }

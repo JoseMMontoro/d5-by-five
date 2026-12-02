@@ -3,6 +3,28 @@
 **Status: Adoption verified from the City's page; final ordinance text not yet read.**
 Last checked 2026-12-01.
 
+<!-- d5:status:start -->
+<!-- Generated from the public record. Text between these markers is rewritten automatically; edit elsewhere. -->
+<div class="d5-ladder" role="group" aria-label="Status: Signed into law">
+<ol class="d5-steps">
+<li class="d5-step d5-done"><span class="d5-mark" aria-hidden="true">✓</span><span class="d5-step-name">Introduced</span><span class="d5-step-state">done</span></li>
+<li class="d5-step d5-done"><span class="d5-mark" aria-hidden="true">✓</span><span class="d5-step-name">In committee</span><span class="d5-step-state">done</span></li>
+<li class="d5-step d5-done"><span class="d5-mark" aria-hidden="true">✓</span><span class="d5-step-name">Passed Council</span><span class="d5-step-state">done</span></li>
+<li class="d5-step d5-current" aria-current="step"><span class="d5-mark" aria-hidden="true">●</span><span class="d5-step-name">Signed into law</span><span class="d5-step-state">current step</span></li>
+</ol>
+<p class="d5-ladder-caption">Shows the main item; each item's own status is in the table below.</p>
+</div>
+
+**Updated 2026-09-24:** Mayor signed (CB 121268).
+
+| Item | Status | Last action | Next step |
+|---|---|---|---|
+| **CB 121268**[^tl-m17316]: Ordinance amending the Comprehensive Plan (2026 annual amendments); we have not confirmed the Northgate plan is part of it | ● Signed into law (step 4 of 4) | 2026-09-24: Mayor signed |  |
+| **Inf 2935**[^tl-m17376]: Chair's Letter on Phase III of the Comprehensive Plan (related; content not read) | ● Heard in committee (step 3 of 3) | 2026-07-30: Select Committee on the Comprehensive Plan: heard in Committee |  |
+
+**Next step:** No next step is scheduled in the record we checked (as of 2026-12-02).
+<!-- d5:status:end -->
+
 ## What it is
 
 An updated city plan for the Northgate area (the "regional center" around the light rail
@@ -20,6 +42,47 @@ framework for how Northgate is expected to grow.
   and the Mayor signed it September 24.[^cb121268] The OPCD page and the same-day passage support
   that the Northgate plan is part of it, but we haven't read the final ordinance text to
   confirm.
+
+<!-- d5:timeline:start -->
+<!-- Generated from the public record. Text between these markers is rewritten automatically; edit elsewhere. -->
+## Timeline from the public record
+
+<details class="d5-timeline" open markdown="1">
+<summary>CB 121268: Ordinance amending the Comprehensive Plan (2026 annual amendments); we have not confirmed the Northgate plan is part of it – ● Signed into law (step 4 of 4)</summary>
+
+| Date | What the record shows |
+|---|---|
+| 2026-07-02 | Introduced |
+| 2026-07-15 | Mayor transmitted the legislation to the Council |
+| 2026-08-04 | Referred by the City Council |
+| 2026-08-05 | Land Use and Sustainability Committee: discussed |
+| 2026-09-11 | Land Use and Sustainability Committee: discussed |
+| 2026-09-16 | Land Use and Sustainability Committee: pass as amended, vote: 4 in favor, 1 abstain (abstain: Joy Hollingsworth) |
+| 2026-09-22 | City Council passed, vote: 9 in favor |
+| 2026-09-22 | OPCD says the Northgate plan "was adopted by City Council on September 22, 2026"[^tl-opcd] |
+| 2026-09-24 | Submitted for the Mayor's signature |
+| 2026-09-24 | Mayor signed |
+
+Source: CB 121268 record.[^tl-m17316]
+
+</details>
+
+<details class="d5-timeline" markdown="1">
+<summary>Inf 2935: Chair's Letter on Phase III of the Comprehensive Plan (related; content not read) – ● Heard in committee (step 3 of 3)</summary>
+
+| Date | What the record shows |
+|---|---|
+| 2026-07-24 | Introduced |
+| 2026-07-30 | Select Committee on the Comprehensive Plan: heard in Committee |
+
+Source: Inf 2935 record.[^tl-m17376]
+
+</details>
+
+[^tl-m17316]: Seattle Legistar, [CB 121268](https://seattle.legistar.com/LegislationDetail.aspx?ID=17316): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
+[^tl-m17376]: Seattle Legistar, [Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
+[^tl-opcd]: [City of Seattle OPCD, Northgate regional center planning](https://www.seattle.gov/opcd/regional-centers-planning/northgate): adoption date (Sept 22, 2026) and the listed contact. Retrieved 2026-12-01.
+<!-- d5:timeline:end -->
 
 ## Who decides, and what's next
 
