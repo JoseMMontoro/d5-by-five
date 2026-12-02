@@ -19,6 +19,7 @@ record, and additions and fixes made by hand.
 
 - **Correction**: Glossary corrected. The entry for urban villages was out of date (the One Seattle Plan renamed place types; the City now calls Northgate a Regional Center), and terms we could not source were removed. [Glossary](glossary.md)
 - **Correction**: Sample newsletter now cites the veto-override rule. The sample newsletter now cites the City Clerk's rule that a veto override takes a two-thirds vote, which explains the Nov 12 result on the RV permit bill. [D5 by Five: Issue 0 (sample)](newsletter/2026-12-01-sample.md)
+- **Correction**: Removed an unsupported "holiday break" claim. The sample newsletter said the Council was on a holiday break and that nothing was on the calendar. The City's record only marks those meetings as cancelled and gives no reason, and a meeting on Dec 3 has since been scheduled, so the wording was changed and a link to the live Meetings page was added. [D5 by Five: Issue 0 (sample)](newsletter/2026-12-01-sample.md)
 - **Site change**: People section added. Added the People section with profiles for Nilu Jenks, Alexis Mercedes Rinck, Dionne Foster, Rod Dembowski and George Davisson. [People to know in District 5](who/people/index.md)
 - **Site change**: Source footnotes added. Added numbered source footnotes to every content page. [Style guide: neutrality and sourcing rules](about/style-guide.md)
 

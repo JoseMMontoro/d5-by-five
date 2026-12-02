@@ -18,7 +18,7 @@ District 5, what's coming up, and how to weigh in. No opinion, with sources on e
 3. A person checks every claim against its source before sending
    ([style guide](../about/style-guide.md)).
 
-During council recess (like December), expect shorter issues. The pipeline can tell us
+In weeks when Council meetings are cancelled, expect shorter issues. The pipeline can tell us
 exactly how quiet it is: in this sample window only two Full Council meetings actually
 took place.[^events]
 

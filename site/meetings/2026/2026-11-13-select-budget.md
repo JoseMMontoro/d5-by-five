@@ -1,0 +1,87 @@
+<!-- d5:meetings:generated -->
+# Select Budget Committee: Friday, November 13, 2026
+
+<span class="d5-status d5-status-held">Held</span>
+
+The Select Budget Committee met on Friday, November 13, 2026 at 9:30 AM. The agenda lists 40 items with file numbers (31 council bills, 5 resolutions, 3 clerk files, 1 information item). Results in the record: 1 Pass, 0 Fail, 39 with no vote result (items that were only discussed or heard have none). No recorded vote was split.[^mtg-event]
+
+## Meeting details
+
+| | |
+|---|---|
+| **When** | Friday, November 13, 2026 at 9:30 AM |
+| **Where** | Council Chamber, City Hall, 600 4th Avenue, Seattle, WA 98104 |
+| **Agenda** | [Agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/11/6773_A_Select_Budget_Committee_26-11-13_Committee_Agenda.pdf)[^mtg-agenda] |
+| **Legistar meeting page** | [Open on Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6773&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
+| **Minutes status in the record** | Final |
+
+## Items on the agenda (40)
+
+| File | What it is | Result | Tally | Not in favor |
+|---|---|---|---|---|
+| [Inf 3022](https://seattle.legistar.com/LegislationDetail.aspx?ID=17713)[^mtg-items] | Introduction and Overview | Heard in Committee |   |   |
+| [CB 121342](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519) | Adopting a budget, including a capital improvement program and position modifications, for The City of Seattle for 2027; and creating positions exempt from civil service; all by a 2/3 vote of the City Council | Postponed | 9–0 |   |
+| [Res 32226](https://seattle.legistar.com/LegislationDetail.aspx?ID=17520) | Endorsing a budget and position modifications for The City of Seattle for 2028 | Discussed |   |   |
+| [CF 314557](https://seattle.legistar.com/LegislationDetail.aspx?ID=17629) | City Council Changes to the 2027 - 2028 Proposed Budget and the 2027 - 2032 Proposed Capital Improvement Program | Discussed |   |   |
+| [CF 314555](https://seattle.legistar.com/LegislationDetail.aspx?ID=17627) | 2027 - 2028 Proposed Budget | Discussed |   |   |
+| [CF 314556](https://seattle.legistar.com/LegislationDetail.aspx?ID=17628) | 2027 - 2032 Capital Improvement Program | Discussed |   |   |
+| [CB 121306](https://seattle.legistar.com/LegislationDetail.aspx?ID=17488) | Acceptance of funding from non-City sources: authorizing the Mayor or the Mayor’s designee to accept and authorize the expenditure of specified grants, private funding, and subsidized loans and to execute, deliver, and perform… | Discussed |   |   |
+| [CB 121308](https://seattle.legistar.com/LegislationDetail.aspx?ID=17491) | The Seattle Monorail: authorizing the Seattle Center Director to execute an amendment to the Amended and Restated Monorail System Concession Agreement between The City of Seattle and Seattle Monorail Services, LLC, previously authorized… | Discussed |   |   |
+| [CB 121309](https://seattle.legistar.com/LegislationDetail.aspx?ID=17492) | Facilities at Seattle Center: adopting the Seattle Center Fee Range Schedule and Terms and Conditions from which the Seattle Center Director is authorized to set fees for use of Seattle Center facilities and property; and superseding… | Discussed |   |   |
+| [CB 121311](https://seattle.legistar.com/LegislationDetail.aspx?ID=17494) | The Seattle Fire Department’s fire prevention services: revising various Seattle Fire Department permit, inspection, and plan review administrative provisions; and amending Sections 22.602.045, 22.602.050, 22.602.070, 22.602.080, and… | Discussed |   |   |
+| [CB 121312](https://seattle.legistar.com/LegislationDetail.aspx?ID=17495) | Seattle Parks and Recreation: establishing the 2027-2028 fee schedule for the use of the park properties and other park and recreation facilities and services; and superseding previous park and recreation fee schedules | Discussed |   |   |
+| [Res 32222](https://seattle.legistar.com/LegislationDetail.aspx?ID=17507) | Adopting new principles to guide the City Light Department and the City Budget Office in preparing and authorizing budget contingencies supported by revenues from the Washington State Clean Fuel Standard | Discussed |   |   |
+| [CB 121315](https://seattle.legistar.com/LegislationDetail.aspx?ID=17498) | Authorizing the levy of regular property taxes by The City of Seattle for collection in 2027, representing an increase above the regular property taxes levied for collection in 2026 | Discussed |   |   |
+| [CB 121316](https://seattle.legistar.com/LegislationDetail.aspx?ID=17499) | The levy of property taxes: levying taxes on all real and personal property in The City of Seattle, for the year beginning on the first day of January 2027, as allowed by and for the purposes of the laws authorizing those taxes, which… | Discussed |   |   |
+| [CB 121320](https://seattle.legistar.com/LegislationDetail.aspx?ID=17505) | City financial management: amending Ordinance 127362, which adopted the 2026 budget; changing appropriations to various departments and budget control levels, and from various funds in the Budget; closing certain funds and authorizing the… | Discussed |   |   |
+| [Res 32223](https://seattle.legistar.com/LegislationDetail.aspx?ID=17509) | Establishing the City Council’s intent to fund the Seattle City Employees’ Retirement System as informed by the January 1, 2026 Actuarial Study; and superseding Resolution 31334 | Discussed |   |   |
+| [Res 32224](https://seattle.legistar.com/LegislationDetail.aspx?ID=17510) | Approving interest rates set by the Seattle City Employees’ Retirement System (SCERS) Board of Administration for 2027 | Discussed |   |   |
+| [CB 121319](https://seattle.legistar.com/LegislationDetail.aspx?ID=17504) | The Firefighters’ Pension Fund: repealing Section 1 of Ordinance 117216 as amended by Ordinances 118814, 122293, 122859, 123459, 124057, 124640, and 125190; adopting updated Fund Policies for the Firefighters’ Pension Fund; and… | Discussed |   |   |
+| [CB 121314](https://seattle.legistar.com/LegislationDetail.aspx?ID=17497) | Taxation: increasing the commercial parking tax; amending subsection 5.35.030.B of the Seattle Municipal Code | Discussed |   |   |
+| [Res 32221](https://seattle.legistar.com/LegislationDetail.aspx?ID=17501) | The Seattle Transportation Network Company tax: adopting a spending plan for the proceeds; and superseding Resolution 31914 | Discussed |   |   |
+| [CB 121317](https://seattle.legistar.com/LegislationDetail.aspx?ID=17500) | Deductions from the payroll expense tax: extending an existing deduction for non-profit healthcare entities; and amending Section 5.38.045 of the Seattle Municipal Code | Discussed |   |   |
+| [CB 121318](https://seattle.legistar.com/LegislationDetail.aspx?ID=17502) | The business and occupation tax: amending definitions and related provisions due to amendments to the model business license tax ordinance and other state law amendments; amending Sections 5.30.420, 5.30.450, 5.30.510, 5.30.600, and… | Discussed |   |   |
+| [CB 121323](https://seattle.legistar.com/LegislationDetail.aspx?ID=17512) | The financing of the Human Capital Management System project: amending Ordinance 127131, last amended by Ordinance 127266, to extend the term of an interfund loan | Discussed |   |   |
+| [CB 121324](https://seattle.legistar.com/LegislationDetail.aspx?ID=17513) | The financing of the Seattle Center Revitalization Program: creating the Seattle Center UTGO Bond Fund; authorizing the loan of funds in the amount of $3,221,341 from the Real Estate Excise Tax I Capital Projects Fund and/or the Real… | Discussed |   |   |
+| [CB 121326](https://seattle.legistar.com/LegislationDetail.aspx?ID=17515) | Contracting indebtedness: authorizing and providing for the issuance and sale of limited tax general obligation bonds to pay or reimburse all or a portion of the costs of various elements of the City’s capital improvement program and for… | Discussed |   |   |
+| [CB 121327](https://seattle.legistar.com/LegislationDetail.aspx?ID=17516) | The electric system of The City of Seattle: adopting a system or plan of additions, improvements, and betterments to and extensions of the existing municipal light and electric power generation, transmission, and distribution system of… | Discussed |   |   |
+| [CB 121328](https://seattle.legistar.com/LegislationDetail.aspx?ID=17517) | The drainage and wastewater system of The City of Seattle: adopting a system or plan of additions and betterments to and extensions of the existing drainage and wastewater system; authorizing the issuance and sale of drainage and… | Discussed |   |   |
+| [CB 121329](https://seattle.legistar.com/LegislationDetail.aspx?ID=17518) | The municipal water system of The City of Seattle: adopting a system or plan of additions and betterments to and extensions of the existing municipal water system; authorizing the issuance and sale of water system revenue bonds in one or… | Discussed |   |   |
+| [CB 121321](https://seattle.legistar.com/LegislationDetail.aspx?ID=17508) | The City’s civil service systems: codifying the Civil Service Department as the name of the City department where the Civil Service Commission and the Public Safety Civil Service Commission are located; requiring employees to complete… | Not heard in Committee |   |   |
+| [CB 121307](https://seattle.legistar.com/LegislationDetail.aspx?ID=17490) | Funding from non-City sources: authorizing the Mayor or designee to accept grants, enter into revenue-backed service contracts, and carry forward related appropriations | Discussed |   |   |
+| [CB 121337](https://seattle.legistar.com/LegislationDetail.aspx?ID=17489) | Amending Ordinance 127362, which adopted the 2026 Budget, including the 2026-2031 Capital Improvement Program (CIP); changing appropriations to various departments and budget control levels, and from various funds in the Budget; revising… | Discussed |   |   |
+| [CB 121310](https://seattle.legistar.com/LegislationDetail.aspx?ID=17493) | Permit and activities fees and charges: adopting an inflationary fee adjustment; establishing a Rental Agreement Regulation Fee; making technical and structural corrections to Subtitle IX of Title 22; amending Chapter 22.900H and Sections… | Discussed |   |   |
+| [CB 121313](https://seattle.legistar.com/LegislationDetail.aspx?ID=17496) | Street and sidewalk use: amending the Street Use Permit Fee Schedule authorized by Section 15.04.074 of the Seattle Municipal Code | Discussed |   |   |
+| [CB 121325](https://seattle.legistar.com/LegislationDetail.aspx?ID=17514) | The financing of the Seattle Department of Transportation: authorizing the loan of funds in the amount of $63,500,000 from multiple city funds to the Transportation Fund for the purpose of maintaining the Transportation Fund in a positive… | Discussed |   |   |
+| [CB 121322](https://seattle.legistar.com/LegislationDetail.aspx?ID=17511) | City employment: establishing authority to offer a voluntary early separation program for eligible City employees; adding a new Section 4.36.400 to the Seattle Municipal Code | Discussed |   |   |
+| [CB 121340](https://seattle.legistar.com/LegislationDetail.aspx?ID=17709) | Taxation: imposing a local sales and use tax to fund investments in children and their families; adding a new Section 5.60.031 to the Seattle Municipal Code | Discussed |   |   |
+| [CB 121341](https://seattle.legistar.com/LegislationDetail.aspx?ID=17630) | Unfair housing practices: amending Section 14.08.042 of the Seattle Municipal Code to prescribe the use of penalty revenue generated from violations of the City’s Do Not Solicit policy for residential property owners | Discussed |   |   |
+| [CB 121339](https://seattle.legistar.com/LegislationDetail.aspx?ID=17707) | The Fiscal Transparency Program: adding the JumpStart Payroll Expense Tax Fund to the Fiscal Transparency Program; requiring that executive budget proposals include balanced six-year financial plans for the General Fund and JumpStart… | Discussed |   |   |
+| [CB 121338](https://seattle.legistar.com/LegislationDetail.aspx?ID=17706) | Sustainable budgeting practices: requiring final budget parameters that maintain future sustainability in the General Fund and the JumpStart Payroll Expense Tax Fund | Discussed |   |   |
+| [CB 121336](https://seattle.legistar.com/LegislationDetail.aspx?ID=17708) | City finances: creating a fund for depositing proceeds relating to recovery of police salaries paid in error | Discussed |   |   |
+
+*How to read the table:* “Tally” is in favor–opposed, as the record lists it; the record does not say what each motion was, so “in favor” and “opposed” are reported as the record lists them. In a committee, a result such as Pass or Adopt is the committee's recommendation to the Full Council, which takes the final vote on a bill.[^mtg-process] Names come from the roll-call records.[^mtg-votes]
+
+Item titles are shortened from the City's legal titles (for example, the opening “An ordinance relating to” is dropped); follow the file link for the full text.[^mtg-matters]
+
+## D5 angle
+
+Items whose titles mention a place or project on our District 5 term list, or that are tracked on an [issue page](../../issues/index.md). A match means the title names the place; it does not measure who is affected.
+
+- **CB 121342**: Adopting a budget, including a capital improvement program and position modifications, for The City of Seattle for 2027; and creating positions exempt from civil service; all by a 2/3 vote of the City Council (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **Res 32226**: Endorsing a budget and position modifications for The City of Seattle for 2028 (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CF 314557**: City Council Changes to the 2027 - 2028 Proposed Budget and the 2027 - 2032 Proposed Capital Improvement Program (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121315**: Authorizing the levy of regular property taxes by The City of Seattle for collection in 2027, representing an increase above the regular property taxes levied for collection in 2026 (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121316**: The levy of property taxes: levying taxes on all real and personal property in The City of Seattle, for the year beginning on the first day of January 2027, as allowed by and for the purposes of the laws authorizing those taxes, which… (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121314**: Taxation: increasing the commercial parking tax; amending subsection 5.35.030.B of the Seattle Municipal Code (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121340**: Taxation: imposing a local sales and use tax to fund investments in children and their families; adding a new Section 5.60.031 to the Seattle Municipal Code (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121341**: Unfair housing practices: amending Section 14.08.042 of the Seattle Municipal Code to prescribe the use of penalty revenue generated from violations of the City’s Do Not Solicit policy for residential property owners (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121338**: Sustainable budgeting practices: requiring final budget parameters that maintain future sustainability in the General Fund and the JumpStart Payroll Expense Tax Fund (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+- **CB 121336**: City finances: creating a fund for depositing proceeds relating to recovery of police salaries paid in error (relates to a tracked issue: [The 2027-28 city budget](../../issues/budget-2027-28.md))
+
+[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6773&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-11-19.
+[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/11/6773_A_Select_Budget_Committee_26-11-13_Committee_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-11-19.
+[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6773/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-11-19.
+[^mtg-votes]: [Legistar roll-call votes](https://webapi.legistar.com/v1/seattle/eventitems/126937/votes): who voted in favor, opposed or otherwise; the link is the first item with votes, and each item has its own record. Retrieved from the Legistar record as last updated 2026-11-19.
+[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-11-19.
+[^mtg-process]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees make recommendations that the Full Council then considers. Retrieved 2026-12-02.

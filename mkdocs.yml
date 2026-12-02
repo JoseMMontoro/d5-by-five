@@ -31,6 +31,7 @@ theme:
 
 extra_css:
   - stylesheets/people.css
+  - stylesheets/meetings.css
 
 markdown_extensions:
   - tables
@@ -65,6 +66,7 @@ nav:
       - Lake City projects: issues/lake-city.md
       - Pinehurst Station and buses: issues/transit-pinehurst.md
       - Levy safety projects: issues/levy-safety-projects.md
+  - Meetings: meetings/index.md
   - Glossary: glossary.md
   - Changelog: changelog.md
   - About:

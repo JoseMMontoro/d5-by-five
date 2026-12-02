@@ -1,0 +1,14 @@
+/* Meetings section: small status badge on generated meeting pages. */
+.d5-status {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
+}
+.d5-status-held { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
+.d5-status-scheduled { border-style: dashed; }
