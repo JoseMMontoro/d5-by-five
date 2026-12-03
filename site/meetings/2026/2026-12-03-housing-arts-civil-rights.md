@@ -11,7 +11,7 @@ The Housing, Arts, and Civil Rights Committee is scheduled to meet on Thursday, 
 |---|---|
 | **When** | Thursday, December 3, 2026 at 2:00 PM |
 | **Where** | Council Chamber, City Hall, 600 4th Avenue, Seattle, WA 98104 |
-| **Note in the record** | Public Hearing |
+| **Note in the record** | Special Meeting - Public Hearing |
 | **Agenda** | [Agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6945_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-03_Committee_Agenda.pdf)[^mtg-agenda] |
 | **Legistar meeting page** | [Open on Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
@@ -28,7 +28,7 @@ Item titles are shortened from the City's legal titles (for example, the opening
 
 No item on this agenda matched our District 5 term list or a tracked issue.
 
-[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-01.
-[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6945_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-03_Committee_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-01.
-[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6945/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-01.
-[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-01.
+[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-02.
+[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6945_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-03_Committee_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-02.
+[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6945/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-02.
+[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-02.

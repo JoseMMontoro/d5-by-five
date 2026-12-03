@@ -46,7 +46,7 @@ From the City's Legistar records.[^s1] Committees do the detailed review before 
 
 ## Recent split votes
 
-Full Council votes where councilmembers did **not** all vote the same way, taken from the City's official records, for the period we've pulled so far (from 2026-11-16).[^votes] Unanimous votes are left out for length. We list how this councilmember voted and don't characterize why.
+Full Council votes where councilmembers did **not** all vote the same way, taken from the City's official records, for the period we've pulled so far (from 2026-10-01).[^votes] Unanimous votes are left out for length. We list how this councilmember voted and don't characterize why.
 
 No split Full Council votes are recorded for this member in our data yet. (Votes are added as the weekly records are pulled.)
 
@@ -61,4 +61,4 @@ No split Full Council votes are recorded for this member in our data yet. (Votes
 [^s5]: [The Urbanist: Nilu Jenks wins Seattle council seat in blowout](https://www.theurbanist.org/nilu-jenks-wins-seattle-council-seat-in-blowout/): supports “Won the November 3, 2026 special election for the District 5 seat, rep…”. Retrieved 2026-12-02.
 [^s6]: [Council vacancy history (City Clerk)](https://www.seattle.gov/city-clerk/council-vacancy): supports “The seat was previously held by Cathy Moore (who resigned effective Ju…”. Retrieved 2026-12-02.
 [^s7]: [Official bio page (seattle.gov)](https://www.seattle.gov/council/members/nilu-jenks/about-nilu): page text when checked. Retrieved 2026-12-02.
-[^votes]: Seattle Legistar roll-call votes for Full Council meetings, read through the [Legistar Web API](https://webapi.legistar.com/v1/seattle) and saved in weekly snapshots. Each row below links its Legistar record. Snapshots start 2026-11-16. Retrieved 2026-12-02.
+[^votes]: Seattle Legistar roll-call votes for Full Council meetings, read through the [Legistar Web API](https://webapi.legistar.com/v1/seattle) and saved in weekly snapshots. Each row below links its Legistar record. Snapshots start 2026-10-01. Retrieved 2026-12-02.

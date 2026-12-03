@@ -15,6 +15,13 @@ record, and additions and fixes made by hand.
 - If a page here and an official record ever disagree, the official record is right. Tell us and we will
   list the fix.
 
+## December 3, 2026
+
+- **Meeting**: Human Services, Labor, and Economic Development Committee, Dec 4: agenda published. The agenda lists 3 items. [Human Services, Labor, and Economic Development Committee: Friday, December 4, 2026](meetings/2026/2026-12-04-human-services-labor-econ-dev.md)[^c-5898f59e]
+- **People**: Profile updated: Alexis Mercedes Rinck. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Alexis Mercedes Rinck](who/people/alexis-mercedes-rinck.md)
+- **People**: Profile updated: Dionne Foster. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Dionne Foster](who/people/dionne-foster.md)
+- **People**: Profile updated: Nilu Jenks. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Nilu Jenks](who/people/nilu-jenks.md)
+
 ## December 2, 2026
 
 - **Correction**: Glossary corrected. The entry for urban villages was out of date (the One Seattle Plan renamed place types; the City now calls Northgate a Regional Center), and terms we could not source were removed. [Glossary](glossary.md)
@@ -31,3 +38,4 @@ record, and additions and fixes made by hand.
 - **Site change**: Site launched. The site opened with representatives, neighborhoods, a directory of other people, seven issue explainers, a glossary, and a sample newsletter. [D5 by Five](index.md)
 
 [^legistar]: [Seattle Legistar Web API](https://webapi.legistar.com/v1/seattle): the public record of council meetings, agendas and votes that the daily update reads. Retrieved 2026-12-01.
+[^c-5898f59e]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6942&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-03.

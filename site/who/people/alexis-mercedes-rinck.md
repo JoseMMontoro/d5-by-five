@@ -45,7 +45,7 @@ From the City's Legistar records.[^s1] Committees do the detailed review before 
 
 ## Recent split votes
 
-Full Council votes where councilmembers did **not** all vote the same way, taken from the City's official records, for the period we've pulled so far (from 2026-11-16).[^votes] Unanimous votes are left out for length. We list how this councilmember voted and don't characterize why.
+Full Council votes where councilmembers did **not** all vote the same way, taken from the City's official records, for the period we've pulled so far (from 2026-10-01).[^votes] Unanimous votes are left out for length. We list how this councilmember voted and don't characterize why.
 
 | Date | Item | Result | Tally | This member |
 |---|---|---|---|---|
@@ -58,6 +58,12 @@ Full Council votes where councilmembers did **not** all vote the same way, taken
 | 2026-11-20 | [CB 121320](https://seattle.legistar.com/LegislationDetail.aspx?ID=17505): City financial management; amending Ordinance 127362, which adopted the 2026 budget; changing appropriation… | Passed | 8–1 | **In Favor** |
 | 2026-11-20 | [CB 121319](https://seattle.legistar.com/LegislationDetail.aspx?ID=17504): the Firefighters’ Pension Fund; repealing Section 1 of Ordinance 117216 as amended by Ordinances 118814, 12… | Passed | 7–2 | **In Favor** |
 | 2026-11-20 | [CB 121310](https://seattle.legistar.com/LegislationDetail.aspx?ID=17493): permit and activities fees and charges; adopting an inflationary fee adjustment; establishing a Rental Agre… | Passed | 7–1 (1 disqualified) | **Opposed** |
+| 2026-11-12 | [CB 121283](https://seattle.legistar.com/LegislationDetail.aspx?ID=17430): the Traffic Code; creating a new permitting program for owners of motor homes and travel trailers to suppor… | Passed | 5–4 | **Opposed** |
+| 2026-10-20 | [Res 32216](https://seattle.legistar.com/LegislationDetail.aspx?ID=17429): A resolution relating to persons living in vehicles and establishing the Vehicle Resident Assistance Progra… | Passed | 8–1 | **Opposed** |
+| 2026-10-20 | [IRC 539](https://seattle.legistar.com/LegislationDetail.aspx?ID=17638): October 20, 2026 | Passed | 8–0 (1 absent(nv)) | **In Favor** |
+| 2026-10-20 | [CB 121283](https://seattle.legistar.com/LegislationDetail.aspx?ID=17430): the Traffic Code; creating a new permitting program for owners of motor homes and travel trailers to suppor… | Passed | 6–3 | **Opposed** |
+| 2026-10-20 | [CB 121282](https://seattle.legistar.com/LegislationDetail.aspx?ID=17428): vehicle residency permitting and outreach; amending Ordinance 127362, which adopted the 2026 budget, includ… | Passed | 6–3 | **In Favor** |
+| 2026-10-20 | [CB 121280](https://seattle.legistar.com/LegislationDetail.aspx?ID=17426): the Traffic Code; revising the definition of "junk motor vehicle"; and amending Section 11.14.268 of the Se… | Passed | 8–1 | **Opposed** |
 
 *Last verified 2026-12-02. Photo: none yet.*
 
@@ -68,4 +74,4 @@ Full Council votes where councilmembers did **not** all vote the same way, taken
 [^s3]: [City Clerk: Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): what the office does and how it works. Retrieved 2026-12-02.
 [^s4]: [City of Seattle: Elected Officials](https://www.seattle.gov/elected-officials): what the office does and how it works. Retrieved 2026-12-02.
 [^s5]: [Official bio (seattle.gov)](https://www.seattle.gov/council/members/alexis-mercedes-rinck/about-alexis): supports “Her official bio says she earned a degree in political science and soc…”. Retrieved 2026-12-02.
-[^votes]: Seattle Legistar roll-call votes for Full Council meetings, read through the [Legistar Web API](https://webapi.legistar.com/v1/seattle) and saved in weekly snapshots. Each row below links its Legistar record. Snapshots start 2026-11-16. Retrieved 2026-12-02.
+[^votes]: Seattle Legistar roll-call votes for Full Council meetings, read through the [Legistar Web API](https://webapi.legistar.com/v1/seattle) and saved in weekly snapshots. Each row below links its Legistar record. Snapshots start 2026-10-01. Retrieved 2026-12-02.
