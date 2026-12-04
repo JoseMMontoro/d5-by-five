@@ -18,6 +18,9 @@ record, and additions and fixes made by hand.
 ## December 4, 2026
 
 - **Site change**: AI-written bill summaries added to issue pages. Issue pages now show a short plain-English summary of each tracked bill, written by AI and checked by software against the City's record. No person reviews these summaries before they appear, and each is labeled as AI-written. How the checks work, and what they can't catch, is explained on the How we work page. [How we work](about/how-we-work.md)
+- **Issue timeline**: AI-written summaries added for 3 bills. Plain-English summaries, labelled as AI-written and checked by software against the Legistar record, were added for CB 121314, CB 121342, CB 121341.[^c-d90703f4]
+- **Meeting**: Human Services, Labor, and Economic Development Committee, Dec 4: results recorded. 3 items: 3 Pass, 0 Fail, 0 no vote result. [Human Services, Labor, and Economic Development Committee: Friday, December 4, 2026](meetings/2026/2026-12-04-human-services-labor-econ-dev.md)[^c-cda401ca]
+- **Meeting**: Full Council, Dec 8: agenda published. The agenda lists 8 items. [Full Council: Tuesday, December 8, 2026](meetings/2026/2026-12-08-full-council.md)[^c-3a44b030]
 
 ## December 3, 2026
 
@@ -47,6 +50,9 @@ record, and additions and fixes made by hand.
 - **Site change**: Site launched. The site opened with representatives, neighborhoods, a directory of other people, seven issue explainers, a glossary, and a sample newsletter. [D5 by Five](index.md)
 
 [^legistar]: [Seattle Legistar Web API](https://webapi.legistar.com/v1/seattle): the public record of council meetings, agendas and votes that the daily update reads. Retrieved 2026-12-01.
+[^c-d90703f4]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17497): the public record behind this entry. Retrieved 2026-12-04.
+[^c-cda401ca]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6942&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-04.
+[^c-3a44b030]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6951&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-04.
 [^c-c7d2e0a9]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519): the public record behind this entry. Retrieved 2026-12-03.
 [^c-ed6177a8]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519): the public record behind this entry. Retrieved 2026-12-03.
 [^c-b05b9dd8]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=15916): the public record behind this entry. Retrieved 2026-12-03.
