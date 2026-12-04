@@ -62,6 +62,12 @@ verified**.
 <details class="d5-timeline" open markdown="1">
 <summary>CB 120985: Ordinance repealing and replacing the Comprehensive Plan – ● Signed into law (step 4 of 4)</summary>
 
+!!! info "Plain-English summary, written by AI from the bill's official title and record and checked against the source"
+
+    Based on its official title and record, this ordinance repeals and replaces the Seattle Comprehensive Plan with a major update, including a new Future Land Use Map. The record shows the City Council passed it as amended on December 16, 2025, and the Mayor signed it on December 22, 2025.[^ai-15916]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
+
 | Date | What the record shows |
 |---|---|
 | 2025-03-03 | Introduced |
@@ -85,6 +91,12 @@ Source: CB 120985 record.[^tl-m15916]
 <details class="d5-timeline" markdown="1">
 <summary>Res 32203: Resolution directing OPCD to develop zoning and plan changes for more housing – ● In committee (step 2 of 3)</summary>
 
+!!! info "Plain-English summary, written by AI from the resolution text and its official record and checked against the source"
+
+    Resolution 32203 is a Council resolution that would direct the Office of Planning and Community Development to study zoning and development changes that could create more housing. The record lists its status as In Committee. The City Council referred it on May 12, 2026, and the Select Committee on the Comprehensive Plan discussed it on May 14, 2026. The study areas include areas within walking distance of frequent transit stops, Regional and Urban Centers, new and expanded Neighborhood Centers, and transit station areas.[^ai-17119][^ai-17119-api]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
+
 | Date | What the record shows |
 |---|---|
 | 2026-04-29 | Introduced |
@@ -97,6 +109,12 @@ Source: Res 32203 record.[^tl-m17119]
 
 <details class="d5-timeline" markdown="1">
 <summary>Inf 2935: Chair's Letter on Phase III of the Comprehensive Plan – ● Heard in committee (step 3 of 3)</summary>
+
+!!! info "Plain-English summary, written by AI from the information item's official title and record and checked against the source"
+
+    Based on its official title and record, Council file Inf 2935 is a discussion of the Chair's Letter on Phase III of the Comprehensive Plan. The record shows it was heard in committee by the Select Committee on the Comprehensive Plan on July 30, 2026.[^ai-17376]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
 
 | Date | What the record shows |
 |---|---|
@@ -122,6 +140,10 @@ Source: Phase II zoning changes page.[^tl-comp-page]
 [^tl-m17119]: Seattle Legistar, [Res 32203](https://seattle.legistar.com/LegislationDetail.aspx?ID=17119): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
 [^tl-m17376]: Seattle Legistar, [Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
 [^tl-comp-page]: [Seattle City Council, Comprehensive Plan](https://www.seattle.gov/council/topics/comprehensive-plan): the Phase II pause and the "early 2027" expectation (page last updated Aug 10, 2026). Retrieved 2026-12-01.
+[^ai-15916]: [Seattle Legistar record, CB 120985](https://seattle.legistar.com/LegislationDetail.aspx?ID=15916): official title and action history the summary was written from. Retrieved 2026-12-03.
+[^ai-17119]: [Seattle Legistar record, Res 32203](https://seattle.legistar.com/LegislationDetail.aspx?ID=17119): official title and action history the summary was written from. Retrieved 2026-12-03.
+[^ai-17119-api]: [Legistar Web API, Res 32203](https://webapi.legistar.com/v1/seattle/matters/17119): bill text the summary was written from and quotes were checked against. Retrieved 2026-12-03.
+[^ai-17376]: [Seattle Legistar record, Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): official title and action history the summary was written from. Retrieved 2026-12-03.
 <!-- d5:timeline:end -->
 
 ## Who decides, and what's next

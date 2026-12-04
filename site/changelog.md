@@ -21,7 +21,12 @@ record, and additions and fixes made by hand.
 
 ## December 3, 2026
 
+- **Issue status**: CB 121342: Mayor signed. The Legistar record shows, on 2026-12-03: Mayor signed. Status of CB 121342: Signed into law. [The 2027–28 city budget](issues/budget-2027-28.md)[^c-c7d2e0a9]
+- **Issue timeline**: CB 121342: Submitted for the Mayor's signature. The Legistar record shows, on 2026-11-23: Submitted for the Mayor's signature. Status of CB 121342: Passed Council. [The 2027–28 city budget](issues/budget-2027-28.md)[^c-ed6177a8]
+- **Issue timeline**: AI-written summaries added for 11 bills. Plain-English summaries, labelled as AI-written and checked by software against the Legistar record, were added for CB 120985, Res 32203, CB 121250, Inf 2935, CB 121315, CB 121316, Res 32226, CF 314557 and 3 more.[^c-b05b9dd8]
 - **Meeting**: Human Services, Labor, and Economic Development Committee, Dec 4: agenda published. The agenda lists 3 items. [Human Services, Labor, and Economic Development Committee: Friday, December 4, 2026](meetings/2026/2026-12-04-human-services-labor-econ-dev.md)[^c-5898f59e]
+- **Meeting**: Council Briefing, Dec 7: agenda published. The agenda lists 2 items. [Council Briefing: Monday, December 7, 2026](meetings/2026/2026-12-07-council-briefing.md)[^c-9f96bfc7]
+- **Meeting**: Public Safety Committee, Dec 8: agenda published. The agenda lists 1 item. [Public Safety Committee: Tuesday, December 8, 2026](meetings/2026/2026-12-08-public-safety.md)[^c-dc3e1ca3]
 - **People**: Profile updated: Alexis Mercedes Rinck. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Alexis Mercedes Rinck](who/people/alexis-mercedes-rinck.md)
 - **People**: Profile updated: Dionne Foster. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Dionne Foster](who/people/dionne-foster.md)
 - **People**: Profile updated: Nilu Jenks. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Nilu Jenks](who/people/nilu-jenks.md)
@@ -42,4 +47,9 @@ record, and additions and fixes made by hand.
 - **Site change**: Site launched. The site opened with representatives, neighborhoods, a directory of other people, seven issue explainers, a glossary, and a sample newsletter. [D5 by Five](index.md)
 
 [^legistar]: [Seattle Legistar Web API](https://webapi.legistar.com/v1/seattle): the public record of council meetings, agendas and votes that the daily update reads. Retrieved 2026-12-01.
+[^c-c7d2e0a9]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519): the public record behind this entry. Retrieved 2026-12-03.
+[^c-ed6177a8]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519): the public record behind this entry. Retrieved 2026-12-03.
+[^c-b05b9dd8]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=15916): the public record behind this entry. Retrieved 2026-12-03.
 [^c-5898f59e]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6942&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-03.
+[^c-9f96bfc7]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-03.
+[^c-dc3e1ca3]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6950&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-03.

@@ -76,6 +76,12 @@ Source: CB 121268 record.[^tl-m17316]
 <details class="d5-timeline" markdown="1">
 <summary>Inf 2935: Chair's Letter on Phase III of the Comprehensive Plan (related; content not read) – ● Heard in committee (step 3 of 3)</summary>
 
+!!! info "Plain-English summary, written by AI from the information item's official title and record and checked against the source"
+
+    Based on its official title and record, Council file Inf 2935 is a discussion of the Chair's Letter on Phase III of the Comprehensive Plan. The record shows it was heard in committee by the Select Committee on the Comprehensive Plan on July 30, 2026.[^ai-17376]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
+
 | Date | What the record shows |
 |---|---|
 | 2026-07-24 | Introduced |
@@ -89,6 +95,7 @@ Source: Inf 2935 record.[^tl-m17376]
 [^tl-m17376]: Seattle Legistar, [Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
 [^tl-opcd]: [City of Seattle OPCD, Northgate regional center planning](https://www.seattle.gov/opcd/regional-centers-planning/northgate): adoption date (Sept 22, 2026) and the listed contact. Retrieved 2026-12-01.
 [^ai-17316]: [Seattle Legistar record, CB 121268](https://seattle.legistar.com/LegislationDetail.aspx?ID=17316): official title and action history the summary was written from. Retrieved 2026-12-03.
+[^ai-17376]: [Seattle Legistar record, Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): official title and action history the summary was written from. Retrieved 2026-12-03.
 <!-- d5:timeline:end -->
 
 ## Who decides, and what's next

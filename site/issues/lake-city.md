@@ -96,6 +96,12 @@ Source: NE 130th St and NE 125th St mobility and safety project page.[^tl-sdot-1
 <details class="d5-timeline" markdown="1">
 <summary>CB 121250: Transfers jurisdiction of the Lake City Garage and Plaza to Seattle Parks and Recreation – ● Signed into law (step 4 of 4)</summary>
 
+!!! info "Plain-English summary, written by AI from the bill text and its official record and checked against the source"
+
+    The ordinance transfers jurisdiction of the Lake City Garage and Plaza at 12509 28th Avenue Northeast from the Department of Finance and Administrative Services to Seattle Parks and Recreation for municipal purposes. The transfer supports redevelopment of the Lake City Community Center with affordable rental housing. In place of a cash payment, Parks assumes maintenance and operating costs and grants the Finance department eight parking passes in the garage. The Council passed the ordinance on July 21, 2026, and the Mayor signed it on July 22, 2026.[^ai-17259][^ai-17259-api]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
+
 | Date | What the record shows |
 |---|---|
 | 2026-06-15 | Introduced |
@@ -147,6 +153,8 @@ No dated entries in the record we checked.[^tl-sdot-lcw]
 [^tl-parks-lb]: [Seattle Parks and Recreation, Little Brook Park Redevelopment](https://www.seattle.gov/parks/about-us/projects/little-brook-park-redevelopment): schedule, closure during construction and funding sources (page updated Oct 28, 2026). Retrieved 2026-12-01.
 [^tl-parks-fp]: [Seattle Parks and Recreation, Lake City Floodplain Park Development](https://www.seattle.gov/parks/about-us/projects/lake-city-floodplain-park-development): status, schedule and budget (page updated Oct 20, 2026). Retrieved 2026-12-01.
 [^tl-sdot-lcw]: [Seattle Department of Transportation, Lake City Way Transportation Improvements](https://www.seattle.gov/transportation/projects-and-programs/programs/transit-program/lake-city-way-transportation-improvements): marked "Project Complete" (page last updated November 2022). Retrieved 2026-12-01.
+[^ai-17259]: [Seattle Legistar record, CB 121250](https://seattle.legistar.com/LegislationDetail.aspx?ID=17259): official title and action history the summary was written from. Retrieved 2026-12-03.
+[^ai-17259-api]: [Legistar Web API, CB 121250](https://webapi.legistar.com/v1/seattle/matters/17259): bill text the summary was written from and quotes were checked against. Retrieved 2026-12-03.
 <!-- d5:timeline:end -->
 
 ## Not yet covered

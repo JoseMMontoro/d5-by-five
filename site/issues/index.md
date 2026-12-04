@@ -13,7 +13,7 @@ sources, so these pages describe facts and status only.
 <!-- Generated from the public record. Text between these markers is rewritten automatically; edit elsewhere. -->
 | Issue | Where it stands | Last change | Decided by |
 |---|---|---|---|
-| [The 2027-28 city budget](budget-2027-28.md) | ● Passed Council (step 3 of 4) | 2026-12-01: Mayor signed (CB 121314, CB 121336, CB 121340, CB 121341, Res 32226) <span class="d5-recent">Updated in the last 7 days</span> | City Council; Mayor |
+| [The 2027-28 city budget](budget-2027-28.md) | ● Signed into law (step 4 of 4) | 2026-12-03: Mayor signed (CB 121342) <span class="d5-recent">Updated in the last 7 days</span> | City Council; Mayor |
 | [Comprehensive Plan and zoning](comprehensive-plan.md) | ● Signed into law (step 4 of 4) | 2026-08-10: Council page says the Phase II zoning process is on hold due to ongoing litigation (Phase II zoning changes) | City Council; OPCD |
 | [Northgate Regional Center Plan](northgate-plan.md) | ● Signed into law (step 4 of 4) | 2026-09-24: Mayor signed (CB 121268) | City Council; OPCD |
 | [Aurora Ave N redesign](aurora-ave.md) | ● Planning (step 1 of 5), the least advanced of 2 main items | 2026-10: SDOT page says Phase 2 planning continues into 2028 (SDOT Aurora Ave project (Roy St to N 145th St)) | SDOT; SPU; Mayor's Office (closures) |
