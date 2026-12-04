@@ -15,6 +15,10 @@ record, and additions and fixes made by hand.
 - If a page here and an official record ever disagree, the official record is right. Tell us and we will
   list the fix.
 
+## December 4, 2026
+
+- **Site change**: AI-written bill summaries added to issue pages. Issue pages now show a short plain-English summary of each tracked bill, written by AI and checked by software against the City's record. No person reviews these summaries before they appear, and each is labeled as AI-written. How the checks work, and what they can't catch, is explained on the How we work page. [How we work](about/how-we-work.md)
+
 ## December 3, 2026
 
 - **Meeting**: Human Services, Labor, and Economic Development Committee, Dec 4: agenda published. The agenda lists 3 items. [Human Services, Labor, and Economic Development Committee: Friday, December 4, 2026](meetings/2026/2026-12-04-human-services-labor-econ-dev.md)[^c-5898f59e]

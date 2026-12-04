@@ -68,10 +68,17 @@ avatar and links to the official page.
 
 ## 5. AI use
 
-- AI drafts and summarizes. A human reviews before anything is published.
-- Every AI-generated summary must trace each claim to a source passage.
-- Pages generated with AI assistance say so on the page footer or on the
-  [How we work](how-we-work.md) page.
+- AI drafts and summarizes. Hand-written pages and newsletter issues are reviewed by a person before
+  they are published.
+- **Exception: automatic sections.** Bill summaries written by AI are published without human review, and
+  only after software verifies them against the source record. They must be labeled as AI-written, say that
+  no person reviewed them, and link the record they came from. If any check fails, show non-AI text
+  instead.
+- Every AI-generated summary must trace each claim to a source passage that appears word for word in
+  the record, and every number, date and name must appear in the record.
+- Qualifiers (an offset, credit, exemption or condition) stay in the same sentence as the effect they
+  qualify. Leaving one out can mislead even when every word is true.
+- Corrections to AI summaries are listed in the [changelog](../changelog.md).
 
 ## 6. Corrections
 

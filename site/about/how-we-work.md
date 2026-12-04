@@ -15,13 +15,23 @@ The full rules are in the [style guide](style-guide.md).
 
 ## How AI is used
 
-AI tools help gather public records, draft summaries, and organize pages. They don't
-publish anything on their own:
+AI tools help gather public records, draft pages and write short summaries. How much a person checks
+depends on the part of the site.
 
-- A person reviews each page and each newsletter issue before it goes out.
-- Summaries have to trace to a source document. Claims we can't trace get cut.
-- Vote counts, dates, dollar amounts, and bill numbers are checked against the
-  official record.
+**Automatic sections.** The issue timelines, the meeting pages, the committee and vote tables and the
+plain-English bill summaries on issue pages are rebuilt every day from the City's public record.
+The bill summaries are written by AI, and software checks each one against the record before it appears:
+every statement has to be backed by a quote that appears word for word in the record, and every number,
+date and name has to appear in the record too. If a check fails, no AI summary is shown for that bill.
+**No person reviews these summaries before they appear.** Each one is labeled as AI-written, and links
+the record it was written from.
+
+**Hand-written pages and newsletter issues** are reviewed by a person before they go out.
+
+**What the checks can't catch.** Software can confirm that each statement is true to the record. It can't
+fully confirm that a short summary leaves out nothing important. If you see a summary that is wrong or
+leaves out something that changes its meaning, tell us. We'll fix or remove it and list the correction in
+the [changelog](../changelog.md).
 
 ## Page status labels
 

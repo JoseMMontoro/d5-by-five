@@ -50,6 +50,12 @@ framework for how Northgate is expected to grow.
 <details class="d5-timeline" open markdown="1">
 <summary>CB 121268: Ordinance amending the Comprehensive Plan (2026 annual amendments); we have not confirmed the Northgate plan is part of it – ● Signed into law (step 4 of 4)</summary>
 
+!!! info "Plain-English summary, written by AI from the bill's official title and record and checked against the source"
+
+    Based on its official title and record, this ordinance amends the Seattle Comprehensive Plan to incorporate changes proposed in the 2026 Comprehensive Plan annual amendment process. The City Council passed it on September 22, 2026, and the Mayor signed it on September 24, 2026.[^ai-17316]
+
+    *AI-written. Software checked each quote and number against the Legistar record; no person has reviewed this summary. [How we use AI](../about/how-we-work.md).*
+
 | Date | What the record shows |
 |---|---|
 | 2026-07-02 | Introduced |
@@ -82,6 +88,7 @@ Source: Inf 2935 record.[^tl-m17376]
 [^tl-m17316]: Seattle Legistar, [CB 121268](https://seattle.legistar.com/LegislationDetail.aspx?ID=17316): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
 [^tl-m17376]: Seattle Legistar, [Inf 2935](https://seattle.legistar.com/LegislationDetail.aspx?ID=17376): history of actions, committee and Council votes and status, read through the Legistar Web API. Retrieved 2026-12-02.
 [^tl-opcd]: [City of Seattle OPCD, Northgate regional center planning](https://www.seattle.gov/opcd/regional-centers-planning/northgate): adoption date (Sept 22, 2026) and the listed contact. Retrieved 2026-12-01.
+[^ai-17316]: [Seattle Legistar record, CB 121268](https://seattle.legistar.com/LegislationDetail.aspx?ID=17316): official title and action history the summary was written from. Retrieved 2026-12-03.
 <!-- d5:timeline:end -->
 
 ## Who decides, and what's next
