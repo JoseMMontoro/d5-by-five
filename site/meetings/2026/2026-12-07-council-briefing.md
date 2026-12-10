@@ -13,7 +13,7 @@ The Council Briefing met on Monday, December 7, 2026 at 2:00 PM. The agenda list
 | **Where** | Council Chamber, City Hall, 600 4th Avenue, Seattle, WA 98104 |
 | **Agenda** | [Agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6948_A_Council_Briefing_26-12-07_Council_Briefing.pdf)[^mtg-agenda] |
 | **Legistar meeting page** | [Open on Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| **Minutes status in the record** | Draft |
+| **Minutes status in the record** | Final |
 
 ## Items on the agenda (4)
 

@@ -15,6 +15,11 @@ record, and additions and fixes made by hand.
 - If a page here and an official record ever disagree, the official record is right. Tell us and we will
   list the fix.
 
+## December 9, 2026
+
+- **Meeting**: Full Council, Dec 8: results recorded. 9 items: 9 Pass, 0 Fail, 0 no vote result. [Full Council: Tuesday, December 8, 2026](meetings/2026/2026-12-08-full-council.md)[^c-30fb0ae7]
+- **Meeting**: Public Safety Committee, Dec 8: results recorded. 1 item: 0 Pass, 0 Fail, 1 no vote result. [Public Safety Committee: Tuesday, December 8, 2026](meetings/2026/2026-12-08-public-safety.md)[^c-77916980]
+
 ## December 8, 2026
 
 - **Meeting**: Council Briefing, Dec 7: results recorded. 4 items: 0 Pass, 0 Fail, 4 no vote result. [Council Briefing: Monday, December 7, 2026](meetings/2026/2026-12-07-council-briefing.md)[^c-1a81e091]
@@ -58,6 +63,8 @@ record, and additions and fixes made by hand.
 - **Site change**: Site launched. The site opened with representatives, neighborhoods, a directory of other people, seven issue explainers, a glossary, and a sample newsletter. [D5 by Five](index.md)
 
 [^legistar]: [Seattle Legistar Web API](https://webapi.legistar.com/v1/seattle): the public record of council meetings, agendas and votes that the daily update reads. Retrieved 2026-12-01.
+[^c-30fb0ae7]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6951&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-09.
+[^c-77916980]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6950&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-09.
 [^c-1a81e091]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-08.
 [^c-1de2562d]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-05.
 [^c-d90703f4]: [Source on seattle.legistar.com](https://seattle.legistar.com/LegislationDetail.aspx?ID=17497): the public record behind this entry. Retrieved 2026-12-04.
