@@ -9,16 +9,17 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 
 | When | Meeting | Status | What the record shows | Links |
 |---|---|---|---|---|
-| Dec 9 (Wed) 2:00 PM | Housing, Arts, and Civil Rights Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6947&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 10 (Thu) 9:30 AM | Governance and Utilities Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6938&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 10 (Thu) 2:00 PM | Select Committee on Federal Administration and Policy Changes | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6941&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 14 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6939&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 16 (Wed) 2:00 PM | Parks and City Light Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6949&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
+| Dec 17 (Thu) 2:00 PM | Housing, Arts, and Civil Rights Committee | Scheduled | 8 agenda items | [Summary](2026/2026-12-17-housing-arts-civil-rights.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6957_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-17_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6957&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Recent (last 30 days)
 
 | When | Meeting | Status | What the record shows | Links |
 |---|---|---|---|---|
+| Dec 9 (Wed) 2:00 PM | Housing, Arts, and Civil Rights Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6947&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 8 (Tue) 9:30 AM | Public Safety Committee | Held | 1 item: 0 Pass, 0 Fail, 1 no vote result | [Summary](2026/2026-12-08-public-safety.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6950_A_Public_Safety_Committee_26-12-08_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6950&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 8 (Tue) 2:00 PM | Full Council | Held | 9 items: 9 Pass, 0 Fail, 0 no vote result | [Summary](2026/2026-12-08-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6951_A_City_Council_26-12-08_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6951&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 7 (Mon) 2:00 PM | Council Briefing | Held | 4 items: 0 Pass, 0 Fail, 4 no vote result | [Summary](2026/2026-12-07-council-briefing.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6948_A_Council_Briefing_26-12-07_Council_Briefing.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
@@ -39,7 +40,6 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Nov 13 (Fri) 9:30 AM | Select Budget Committee | Held | 40 items: 1 Pass, 0 Fail, 39 no vote result | [Summary](2026/2026-11-13-select-budget.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6773_A_Select_Budget_Committee_26-11-13_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6773&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 12 (Thu) 9:30 AM | Full Council | Held | 1 item: 1 Pass, 0 Fail, 0 no vote result; 1 split vote | [Summary](2026/2026-11-12-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6922_A_City_Council_26-11-12_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6922&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 10 (Tue) 2:00 PM | Full Council | Held | 4 items: 4 Pass, 0 Fail, 0 no vote result | [Summary](2026/2026-11-10-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6920_A_City_Council_26-11-10_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6920&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Nov 9 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6900&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
@@ -65,6 +65,6 @@ Per the City Council's public comment page, the Council takes written and oral c
 
 Procedures can change; check the Council page before you go.
 
-[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-09.
+[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-10.
 [^idx-clerk]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees publish agendas with a public comment period and make recommendations; the Full Council then votes. Retrieved 2026-12-02.
 [^idx-comment]: [City Council, Public Comment](https://www.seattle.gov/council/committees/public-comment): written and oral comment options, registration times and the two-minute limit. Retrieved 2026-12-02.
