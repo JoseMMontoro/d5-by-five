@@ -15,6 +15,10 @@ record, and additions and fixes made by hand.
 - If a page here and an official record ever disagree, the official record is right. Tell us and we will
   list the fix.
 
+## December 11, 2026
+
+- **Meeting**: Full Council, Dec 15: agenda published. The agenda lists 21 items. [Full Council: Tuesday, December 15, 2026](meetings/2026/2026-12-15-full-council.md)[^c-e5d9c6a1]
+
 ## December 10, 2026
 
 - **Meeting**: Housing, Arts, and Civil Rights Committee, Dec 17: agenda published. The agenda lists 8 items. [Housing, Arts, and Civil Rights Committee: Thursday, December 17, 2026](meetings/2026/2026-12-17-housing-arts-civil-rights.md)[^c-46688dce]
@@ -67,6 +71,7 @@ record, and additions and fixes made by hand.
 - **Site change**: Site launched. The site opened with representatives, neighborhoods, a directory of other people, seven issue explainers, a glossary, and a sample newsletter. [D5 by Five](index.md)
 
 [^legistar]: [Seattle Legistar Web API](https://webapi.legistar.com/v1/seattle): the public record of council meetings, agendas and votes that the daily update reads. Retrieved 2026-12-01.
+[^c-e5d9c6a1]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6960&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-11.
 [^c-46688dce]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6957&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-10.
 [^c-30fb0ae7]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6951&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-09.
 [^c-77916980]: [Source on seattle.legistar.com](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6950&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): the public record behind this entry. Retrieved 2026-12-09.
