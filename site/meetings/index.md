@@ -39,10 +39,10 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Nov 16 (Mon) 9:30 AM | Select Budget Committee | Held | 41 items: 34 Pass, 2 Fail, 5 no vote result; 8 split votes | [Summary](2026/2026-11-16-select-budget.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6774_A_Select_Budget_Committee_26-11-16_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6774&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 16 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6901&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 13 (Fri) 9:30 AM | Select Budget Committee | Held | 40 items: 1 Pass, 0 Fail, 39 no vote result | [Summary](2026/2026-11-13-select-budget.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6773_A_Select_Budget_Committee_26-11-13_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6773&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Nov 12 (Thu) 9:30 AM | Full Council | Held | 1 item: 1 Pass, 0 Fail, 0 no vote result; 1 split vote | [Summary](2026/2026-11-12-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6922_A_City_Council_26-11-12_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6922&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
+- Nov 12, Full Council: [summary](2026/2026-11-12-full-council.md), 1 item: 1 Pass, 0 Fail, 0 no vote result; 1 split vote
 - Nov 10, Full Council: [summary](2026/2026-11-10-full-council.md), 4 items: 4 Pass, 0 Fail, 0 no vote result
 - Nov 5, Select Budget Committee: [summary](2026/2026-11-05-select-budget.md), No items with file numbers in the record
 - Nov 4, Select Budget Committee: [summary](2026/2026-11-04-select-budget.md), 2 items: 0 Pass, 0 Fail, 2 no vote result
