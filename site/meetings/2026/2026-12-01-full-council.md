@@ -13,7 +13,7 @@ The Full Council met on Tuesday, December 1, 2026 at 2:00 PM. The agenda lists 2
 | **Where** | Council Chamber, City Hall, 600 4th Avenue, Seattle, WA 98104 |
 | **Agenda** | [Agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6934_A_City_Council_26-12-01_Full_Council_Meeting_Agenda.pdf)[^mtg-agenda] |
 | **Legistar meeting page** | [Open on Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6934&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| **Minutes status in the record** | Draft |
+| **Minutes status in the record** | Final |
 
 ## Items on the agenda (2)
 
