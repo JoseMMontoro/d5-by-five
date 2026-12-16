@@ -48,7 +48,9 @@ From the City's Legistar records.[^s1] Committees do the detailed review before 
 
 Full Council votes where councilmembers did **not** all vote the same way, taken from the City's official records, for the period we've pulled so far (from 2026-10-01).[^votes] Unanimous votes are left out for length. We list how this councilmember voted and don't characterize why.
 
-No split Full Council votes are recorded for this member in our data yet. (Votes are added as the weekly records are pulled.)
+| Date | Item | Result | Tally | This member |
+|---|---|---|---|---|
+| 2026-12-15 | [Res 32227](https://seattle.legistar.com/LegislationDetail.aspx?ID=17705): A resolution setting forth The City of Seattle’s 2027 State Legislative Agenda. | Passed | 7–2 | **In Favor** |
 
 *Last verified 2026-12-02. Photo: none yet.*
 

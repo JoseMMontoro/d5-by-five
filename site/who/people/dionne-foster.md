@@ -49,6 +49,7 @@ Full Council votes where councilmembers did **not** all vote the same way, taken
 
 | Date | Item | Result | Tally | This member |
 |---|---|---|---|---|
+| 2026-12-15 | [Res 32227](https://seattle.legistar.com/LegislationDetail.aspx?ID=17705): A resolution setting forth The City of Seattle’s 2027 State Legislative Agenda. | Passed | 7–2 | **In Favor** |
 | 2026-11-20 | [Res 32226](https://seattle.legistar.com/LegislationDetail.aspx?ID=17520): A resolution endorsing a budget and position modifications for The City of Seattle for 2028. | Passed | 7–2 | **In Favor** |
 | 2026-11-20 | [Res 32222](https://seattle.legistar.com/LegislationDetail.aspx?ID=17507): A resolution adopting new principles to guide the City Light Department and the City Budget Office in prepa… | Passed | 8–1 | **In Favor** |
 | 2026-11-20 | [CB 121342](https://seattle.legistar.com/LegislationDetail.aspx?ID=17519): adopting a budget, including a capital improvement program and position modifications, for The City of Seat… | Passed | 7–2 | **In Favor** |
