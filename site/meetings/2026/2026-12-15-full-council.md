@@ -13,7 +13,7 @@ The Full Council met on Tuesday, December 15, 2026 at 2:00 PM. The agenda lists 
 | **Where** | Council Chamber, City Hall, 600 4th Avenue, Seattle, WA 98104 |
 | **Agenda** | [Agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6960_A_City_Council_26-12-15_Full_Council_Meeting_Agenda.pdf)[^mtg-agenda] |
 | **Legistar meeting page** | [Open on Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6960&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| **Minutes status in the record** | Ready for Clerk Review |
+| **Minutes status in the record** | Draft |
 
 ## Items on the agenda (22)
 
@@ -79,8 +79,8 @@ Nilu Jenks took office Nov 24, 2026. Votes recorded for her at this meeting:[^mt
 | CB 121352 | City employment: providing wage increases for 2027 for certain non-represented City job titles | In Favor |
 | CB 121275 | Commercial tenancies: establishing lessor requirements to provide transparency regarding access to the lease agreement, previous certificate of occupancy for the space, the existing conditions of the space, and triple net expenses; adding… | In Favor |
 
-[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6960&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-16.
-[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6960_A_City_Council_26-12-15_Full_Council_Meeting_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-16.
-[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6960/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-16.
-[^mtg-votes]: [Legistar roll-call votes](https://webapi.legistar.com/v1/seattle/eventitems/127807/votes): who voted in favor, opposed or otherwise; the link is the first item with votes, and each item has its own record. Retrieved from the Legistar record as last updated 2026-12-16.
-[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-16.
+[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6960&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-17.
+[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6960_A_City_Council_26-12-15_Full_Council_Meeting_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-17.
+[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6960/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-17.
+[^mtg-votes]: [Legistar roll-call votes](https://webapi.legistar.com/v1/seattle/eventitems/127807/votes): who voted in favor, opposed or otherwise; the link is the first item with votes, and each item has its own record. Retrieved from the Legistar record as last updated 2026-12-17.
+[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-17.

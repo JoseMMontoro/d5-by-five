@@ -34,7 +34,7 @@ Item titles are shortened from the City's legal titles (for example, the opening
 
 No item on this agenda matched our District 5 term list or a tracked issue.
 
-[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6957&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-10.
-[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6957_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-17_Committee_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-10.
-[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6957/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-10.
-[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-10.
+[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6957&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-16.
+[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6957_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-17_Committee_Agenda.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-16.
+[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6957/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-16.
+[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-16.
