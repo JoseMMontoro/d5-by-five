@@ -11,6 +11,7 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 |---|---|---|---|---|
 | Dec 21 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6963&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 28 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6964&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
+| Jan 4 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Recent (last 30 days)
 
@@ -36,10 +37,10 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Nov 24 (Tue) 9:30 AM | Public Safety Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6927&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 24 (Tue) 2:00 PM | Full Council | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6932&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 23 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6902&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Nov 20 (Fri) 1:00 PM | Full Council | Held | 41 items: 40 Pass, 1 Fail, 0 no vote result; 9 split votes | [Summary](2026/2026-11-20-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/11/6924_A_City_Council_26-11-20_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6924&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
+- Nov 20, Full Council: [summary](2026/2026-11-20-full-council.md), 41 items: 40 Pass, 1 Fail, 0 no vote result; 9 split votes
 - Nov 19, Select Budget Committee: [summary](2026/2026-11-19-select-budget.md), 3 items: 3 Pass, 0 Fail, 0 no vote result; 2 split votes
 - Nov 16, Select Budget Committee: [summary](2026/2026-11-16-select-budget.md), 41 items: 34 Pass, 2 Fail, 5 no vote result; 8 split votes
 - Nov 13, Select Budget Committee: [summary](2026/2026-11-13-select-budget.md), 40 items: 1 Pass, 0 Fail, 39 no vote result
