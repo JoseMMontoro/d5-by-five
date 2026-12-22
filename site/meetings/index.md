@@ -9,14 +9,15 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 
 | When | Meeting | Status | What the record shows | Links |
 |---|---|---|---|---|
-| Dec 21 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6963&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 28 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6964&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Jan 4 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
+| Jan 5 (Tue) 2:00 PM | Full Council | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6921&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Recent (last 30 days)
 
 | When | Meeting | Status | What the record shows | Links |
 |---|---|---|---|---|
+| Dec 21 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6963&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 18 (Fri) 9:30 AM | Human Services, Labor, and Economic Development Committee | Held | 7 items: 6 Pass, 0 Fail, 1 no vote result | [Summary](2026/2026-12-18-human-services-labor-econ-dev.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6961_A_Human_Services%2C_Labor%2C_and_Economic_Development_Committee_26-12-18_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6961&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 17 (Thu) 2:00 PM | Housing, Arts, and Civil Rights Committee | Held | 8 items: 8 Pass, 0 Fail, 0 no vote result; 1 split vote | [Summary](2026/2026-12-17-housing-arts-civil-rights.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6957_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-17_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6957&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 16 (Wed) 2:00 PM | Parks and City Light Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6949&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
