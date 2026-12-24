@@ -37,7 +37,6 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Nov 25 (Wed) 2:00 PM | Housing, Arts, and Civil Rights Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6926&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 24 (Tue) 9:30 AM | Public Safety Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6927&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 24 (Tue) 2:00 PM | Full Council | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6932&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Nov 23 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6902&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
@@ -69,6 +68,6 @@ Per the City Council's public comment page, the Council takes written and oral c
 
 Procedures can change; check the Council page before you go.
 
-[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-18.
+[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-23.
 [^idx-clerk]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees publish agendas with a public comment period and make recommendations; the Full Council then votes. Retrieved 2026-12-02.
 [^idx-comment]: [City Council, Public Comment](https://www.seattle.gov/council/committees/public-comment): written and oral comment options, registration times and the two-minute limit. Retrieved 2026-12-02.
