@@ -34,7 +34,6 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Dec 2 (Wed) 2:00 PM | Parks and City Light Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6935&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 1 (Tue) 2:00 PM | Full Council | Held | 2 items: 2 Pass, 0 Fail, 0 no vote result | [Summary](2026/2026-12-01-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6934_A_City_Council_26-12-01_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6934&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Nov 30 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6929&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Nov 25 (Wed) 2:00 PM | Housing, Arts, and Civil Rights Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6926&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
