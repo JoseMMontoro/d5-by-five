@@ -11,7 +11,6 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 |---|---|---|---|---|
 | Jan 4 (Mon) 2:00 PM | Council Briefing | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Jan 5 (Tue) 2:00 PM | Full Council | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6921&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Jan 12 (Tue) 2:00 PM | Full Council | Scheduled | 14 agenda items | [Summary](2027/2027-01-12-full-council.md) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6968&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Recent (last 30 days)
 
@@ -66,6 +65,6 @@ Per the City Council's public comment page, the Council takes written and oral c
 
 Procedures can change; check the Council page before you go.
 
-[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-23.
+[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-30.
 [^idx-clerk]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees publish agendas with a public comment period and make recommendations; the Full Council then votes. Retrieved 2026-12-02.
 [^idx-comment]: [City Council, Public Comment](https://www.seattle.gov/council/committees/public-comment): written and oral comment options, registration times and the two-minute limit. Retrieved 2026-12-02.

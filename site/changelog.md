@@ -17,7 +17,7 @@ record, and additions and fixes made by hand.
 
 ## December 29, 2026
 
-- **Meeting**: Full Council, Jan 12: agenda published. The agenda lists 14 items. [Full Council: Tuesday, January 12, 2027](meetings/2027/2027-01-12-full-council.md)[^c-64366528]
+- **Meeting**: Full Council, Jan 12: agenda published. The agenda lists 14 items.[^c-64366528]
 
 ## December 19, 2026
 
