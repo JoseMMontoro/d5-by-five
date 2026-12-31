@@ -15,6 +15,11 @@ record, and additions and fixes made by hand.
 - If a page here and an official record ever disagree, the official record is right. Tell us and we will
   list the fix.
 
+## December 31, 2026
+
+- **People**: Profile updated: Alexis Mercedes Rinck. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Alexis Mercedes Rinck](who/people/alexis-mercedes-rinck.md)
+- **People**: Profile updated: Dionne Foster. Committee assignments or recent votes shown on this profile were refreshed from the public record. [Dionne Foster](who/people/dionne-foster.md)
+
 ## December 29, 2026
 
 - **Meeting**: Full Council, Jan 12: agenda published. The agenda lists 14 items.[^c-64366528]
