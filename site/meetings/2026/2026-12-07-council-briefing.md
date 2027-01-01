@@ -36,9 +36,9 @@ No item on this agenda matched our District 5 term list or a tracked issue.
 
 No roll-call vote by Nilu Jenks is recorded for this meeting in the record we checked.[^mtg-votes]
 
-[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2026-12-08.
-[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6948_A_Council_Briefing_26-12-07_Council_Briefing.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2026-12-08.
-[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6948/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2026-12-08.
-[^mtg-votes]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6948/eventitems): no roll-call votes are attached to this meeting's items in the record. Retrieved from the Legistar record as last updated 2026-12-08.
-[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2026-12-08.
+[^mtg-event]: [Seattle Legistar meeting page](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C): date, time, place and agenda status of the meeting. Retrieved from the Legistar record as last updated 2027-01-01.
+[^mtg-agenda]: [Published agenda (PDF)](https://legistar2.granicus.com/seattle/meetings/2026/12/6948_A_Council_Briefing_26-12-07_Council_Briefing.pdf): the agenda as published by the City Clerk. Retrieved from the Legistar record as last updated 2027-01-01.
+[^mtg-items]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6948/eventitems): the list of items, their file numbers and the result recorded for each. Retrieved from the Legistar record as last updated 2027-01-01.
+[^mtg-votes]: [Legistar event items](https://webapi.legistar.com/v1/seattle/events/6948/eventitems): no roll-call votes are attached to this meeting's items in the record. Retrieved from the Legistar record as last updated 2027-01-01.
+[^mtg-matters]: [Seattle Legistar legislation records](https://seattle.legistar.com/Legislation.aspx): full titles and histories of the files listed, each linked from its file number. Retrieved from the Legistar record as last updated 2027-01-01.
 [^mtg-process]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees make recommendations that the Full Council then considers. Retrieved 2026-12-02.

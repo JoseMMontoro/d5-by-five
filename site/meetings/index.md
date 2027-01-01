@@ -32,10 +32,10 @@ What the Seattle City Council and its committees did, meeting by meeting, built 
 | Dec 4 (Fri) 9:30 AM | Human Services, Labor, and Economic Development Committee | Held | 3 items: 3 Pass, 0 Fail, 0 no vote result | [Summary](2026/2026-12-04-human-services-labor-econ-dev.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6942_A_Human_Services%2C_Labor%2C_and_Economic_Development_Committee_26-12-04_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6942&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 3 (Thu) 2:00 PM | Housing, Arts, and Civil Rights Committee | Held | 2 items: 0 Pass, 0 Fail, 2 no vote result | [Summary](2026/2026-12-03-housing-arts-civil-rights.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6945_A_Housing%2C_Arts%2C_and_Civil_Rights_Committee_26-12-03_Committee_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 | Dec 2 (Wed) 2:00 PM | Parks and City Light Committee | Cancelled | Cancelled (record: Cancellation Notice) | [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6935&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
-| Dec 1 (Tue) 2:00 PM | Full Council | Held | 2 items: 2 Pass, 0 Fail, 0 no vote result | [Summary](2026/2026-12-01-full-council.md) · [Agenda](https://legistar2.granicus.com/seattle/meetings/2026/12/6934_A_City_Council_26-12-01_Full_Council_Meeting_Agenda.pdf) · [Legistar](https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6934&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C) |
 
 ## Earlier meetings (from November 1, 2026)
 
+- Dec 1, Full Council: [summary](2026/2026-12-01-full-council.md), 2 items: 2 Pass, 0 Fail, 0 no vote result
 - Nov 20, Full Council: [summary](2026/2026-11-20-full-council.md), 41 items: 40 Pass, 1 Fail, 0 no vote result; 9 split votes
 - Nov 19, Select Budget Committee: [summary](2026/2026-11-19-select-budget.md), 3 items: 3 Pass, 0 Fail, 0 no vote result; 2 split votes
 - Nov 16, Select Budget Committee: [summary](2026/2026-11-16-select-budget.md), 41 items: 34 Pass, 2 Fail, 5 no vote result; 8 split votes
@@ -64,6 +64,6 @@ Per the City Council's public comment page, the Council takes written and oral c
 
 Procedures can change; check the Council page before you go.
 
-[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2026-12-30.
+[^idx-legistar]: [Seattle Legistar calendar](https://seattle.legistar.com/Calendar.aspx) and the [Legistar Web API](https://webapi.legistar.com/v1/seattle/events): meetings, agenda status and cancellation notices. Retrieved from the Legistar record as last updated 2027-01-01.
 [^idx-clerk]: [City Clerk, Legislative Process](https://www.seattle.gov/cityclerk/agendas-and-legislative-resources/legislative-process-summary): committees publish agendas with a public comment period and make recommendations; the Full Council then votes. Retrieved 2026-12-02.
 [^idx-comment]: [City Council, Public Comment](https://www.seattle.gov/council/committees/public-comment): written and oral comment options, registration times and the two-minute limit. Retrieved 2026-12-02.

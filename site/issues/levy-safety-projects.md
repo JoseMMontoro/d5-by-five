@@ -19,10 +19,10 @@
 
 | Item | Status | Last action | Next step |
 |---|---|---|---|
-| **Northgate (5th Ave NE)**[^tl-sdot-northgate] | ● Design (step 2 of 5) |  | SDOT lists a construction start of "late 2026" (2026-12)[^tl-sdot-northgate] |
-| **Bitter Lake (N 125th, N 127th and N 128th St)**[^tl-sdot-bl] | ● Contracting/funded (step 3 of 5) |  | SDOT lists construction as expected in late 2026 (2026-12)[^tl-sdot-bl] |
+| **Northgate (5th Ave NE)**[^tl-sdot-northgate] | ● Design (step 2 of 5) |  |  |
+| **Bitter Lake (N 125th, N 127th and N 128th St)**[^tl-sdot-bl] | ● Contracting/funded (step 3 of 5) |  |  |
 
-**Next step:** Bitter Lake (N 125th, N 127th and N 128th St): SDOT lists construction as expected in late 2026 (2026-12)[^tl-sdot-bl] (1 other item also listed in the table).
+**Next step:** No next step is scheduled in the record we checked (as of 2027-01-01).
 <!-- d5:status:end -->
 
 ## What it is
